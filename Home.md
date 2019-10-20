@@ -1,2 +1,2 @@
 Welcome to the pcl_commands wiki!
-![image](https://ibb.co/wCDdrg8)
+![image](https://drive.google.com/file/d/1EgEHkUaGyBVUIgLbaLz8TN68Dzgz1qc-/view?usp=sharing)
